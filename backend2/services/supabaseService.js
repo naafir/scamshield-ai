@@ -1,0 +1,6 @@
+id
+message
+status
+confidence
+explanation
+created_at
